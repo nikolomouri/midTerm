@@ -23,14 +23,16 @@
             <ImageView
                 android:layout_width="20dp"
                 android:layout_height="20dp"
+                android:contentDescription="search"
                 android:src="@drawable/ic_search_" />
             <EditText
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:autofillHints=""
                 android:background="@android:color/transparent"
                 android:hint="search"
                 android:inputType="text"
-                android:paddingStart="8dp"
+                android:layout_marginStart="8dp"
                 android:textColor="#000000"
                 android:textColorHint="#BDBDBD" />
         </LinearLayout>
@@ -38,6 +40,7 @@
         android:id="@+id/cartButton"
         android:layout_width="48dp"
         android:layout_height="48dp"
+        android:contentDescription="cart"
         android:src="@drawable/ic_small_cart"
         app:layout_constraintBottom_toBottomOf="@+id/searchBar"
         app:layout_constraintEnd_toEndOf="parent"
@@ -48,6 +51,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
+            android:contentDescription="oil"
             android:scaleType="fitXY"
             android:src="@drawable/oil"
             app:layout_constraintEnd_toEndOf="parent"
@@ -163,18 +167,19 @@
             android:id="@+id/offersList"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:paddingStart="13dp">
+            android:orientation="vertical">
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:gravity="center_horizontal"
-                android:layout_marginTop="10dp">
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="13dp">
                 <ImageView
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
                     android:adjustViewBounds="true"
+                    android:contentDescription="arrow"
                     android:scaleType="fitXY"
                     android:src="@drawable/ic_arrow_back" />
                 <TextView
@@ -187,11 +192,13 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:gravity="center_horizontal"
-                android:layout_marginTop="16dp">>
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="13dp">
                 <ImageView
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
                     android:adjustViewBounds="true"
+                    android:contentDescription="arrow"
                     android:scaleType="fitXY"
                     android:src="@drawable/ic_arrow_back" />
                 <TextView
@@ -205,11 +212,13 @@
                 android:orientation="horizontal"
                 android:gravity="center_horizontal"
                 android:layout_marginTop="16dp"
-                android:layout_marginBottom="10dp">
+                android:layout_marginBottom="10dp"
+                android:layout_marginStart="13dp">
                 <ImageView
                     android:layout_width="wrap_content"
                     android:layout_height="20dp"
                     android:adjustViewBounds="true"
+                    android:contentDescription="arrow"
                     android:scaleType="fitXY"
                     android:src="@drawable/ic_arrow_back" />
                 <TextView
@@ -243,6 +252,7 @@
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:layout_marginStart="8dp"
+                android:contentDescription="call"
                 android:background="@null"
                 android:scaleType="centerCrop"
                 android:src="@drawable/ic_call_" />
@@ -250,6 +260,7 @@
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:layout_marginStart="8dp"
+                android:contentDescription="home"
                 android:background="@null"
                 android:scaleType="centerCrop"
                 android:src="@drawable/ic_home" />
